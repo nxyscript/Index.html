@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NyxScripts</title>
+
+<style>
+
+body{
+background:#0a0a0a;
+color:white;
+font-family:Arial;
+text-align:center;
+margin:0;
+}
+
+header{
+background:#000;
+padding:20px;
+border-bottom:2px solid #00aaff;
+}
+
+h1{
+color:#00aaff;
+}
+
+.container{
+padding:50px 20px;
+}
+
+.script-box{
+background:#111;
+border:1px solid #00aaff33;
+border-radius:15px;
+padding:30px;
+max-width:400px;
+margin:auto;
+}
+
+button{
+background:#00c853;
+border:none;
+padding:15px 20px;
+border-radius:10px;
+font-size:16px;
+color:white;
+cursor:pointer;
+margin-top:20px;
+}
+
+button:hover{
+background:#00e676;
+}
+
+footer{
+margin-top:80px;
+padding:20px;
+color:#888;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>NyxScripts</h1>
+</header>
+
+<div class="container">
+
+<h2>Scripts Roblox</h2>
+
+<div class="script-box">
+
+<h3>Redz Hub</h3>
+
+<p>Script forte para Blox Fruits.</p>
+
+<button onclick="downloadScript()">
+✅ Redz Hub Script Sem Key 2026
+</button>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 NyxScripts
+</footer>
+
+<script>
+
+function downloadScript(){
+
+const code = `loadstring(game:HttpGet("https://raw.githubusercontent.com/huy384/redzHub/refs/heads/main/redzHub.lua"))()`;
+
+const blob = new Blob([code], {type:"text/plain"});
+
+const link = document.createElement("a");
+
+link.href = URL.createObjectURL(blob);
+
+link.download = "redz-hub-script.lua";
+
+link.click();
+
+}
+
+</script>
+
+</body>
+  </html>
